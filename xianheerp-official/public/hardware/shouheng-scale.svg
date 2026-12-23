@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="首衡秤示意">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7fafc"/>
+      <stop offset="0.45" stop-color="#d5dee8"/>
+      <stop offset="1" stop-color="#8ea0b3"/>
+    </linearGradient>
+    <linearGradient id="tray" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c3d0dd"/>
+    </linearGradient>
+    <linearGradient id="led" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12301f"/>
+      <stop offset="1" stop-color="#07150d"/>
+    </linearGradient>
+    <filter id="soft2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0b1b33" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="420" fill="#f4f7fb"/>
+  <ellipse cx="320" cy="374" rx="220" ry="18" fill="#d5deea"/>
+  <g filter="url(#soft2)">
+    <rect x="118" y="168" width="250" height="168" rx="18" fill="url(#steel)" stroke="#7f91a6" stroke-width="2"/>
+    <rect x="142" y="188" width="202" height="92" rx="12" fill="url(#tray)" stroke="#9aabbc"/>
+    <ellipse cx="243" cy="206" rx="78" ry="14" fill="#f8fbff" opacity="0.9"/>
+    <rect x="154" y="292" width="178" height="28" rx="6" fill="#132033"/>
+    <circle cx="176" cy="306" r="5" fill="#34d399"/>
+    <text x="246" y="311" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#d7e4f5">台面秤</text>
+  </g>
+  <rect x="292" y="118" width="18" height="58" rx="6" fill="#8ea0b4"/>
+  <g filter="url(#soft2)">
+    <rect x="248" y="48" width="168" height="86" rx="14" fill="#1b2a3d"/>
+    <rect x="262" y="62" width="140" height="46" rx="8" fill="url(#led)"/>
+    <text x="332" y="94" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="28" fill="#5dff9a">12.60</text>
+    <text x="392" y="122" text-anchor="end" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#9fb3c9">kg</text>
+  </g>
+  <g filter="url(#soft2)">
+    <rect x="404" y="150" width="150" height="168" rx="18" fill="#17253a"/>
+    <rect x="418" y="164" width="122" height="122" rx="8" fill="#1d4ed8"/>
+    <text x="479" y="214" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#ffffff">鲜合收银</text>
+    <text x="479" y="240" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#dbe7ff">方形收银屏</text>
+    <rect x="454" y="298" width="50" height="8" rx="4" fill="#8ea0b4"/>
+  </g>
+</svg>

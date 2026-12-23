@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /web/
+Disallow: /h5/
+Disallow: /cashregister/
+Disallow: /admin-api/
+
+Sitemap: https://www.xianheerp.cn/sitemap.xml
